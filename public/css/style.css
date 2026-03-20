@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #f0f2f5; color: #1c1e21; }
+
+header { background: #1877f2; color: #fff; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+header .logo { font-size: 1.5rem; font-weight: bold; }
+header nav a { color: #fff; text-decoration: none; margin-left: 15px; font-weight: bold; }
+header nav a:hover { text-decoration: underline; }
+
+main { max-width: 600px; margin: 20px auto; padding: 0 10px; }
+
+/* Forms */
+.form-container { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+form input, form button { width: 100%; margin-top: 10px; padding: 10px; border-radius: 5px; border: 1px solid #ccc; font-size: 1rem; }
+form button { background: #1877f2; color: white; border: none; cursor: pointer; font-weight: bold; }
+form button:hover { background: #166fe5; }
+hr { margin: 20px 0; border: 0; border-top: 1px solid #ddd; }
+
+/* Feed */
+.create-post { background: #fff; padding: 15px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+.create-post textarea { width: 100%; border: none; background: #f0f2f5; border-radius: 20px; padding: 15px; resize: none; font-size: 1rem; margin-top: 10px; }
+.create-post button { background: #1877f2; color: white; border: none; padding: 8px 20px; border-radius: 5px; font-weight: bold; margin-top: 10px; cursor: pointer; }
+
+.post-card { background: #fff; padding: 15px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+.post-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.post-header h4 { font-size: 1.1rem; }
+.post-header span { color: #65676b; font-size: 0.9rem; }
+.post-body { font-size: 1rem; margin-bottom: 15px; }
+.post-footer { display: flex; border-top: 1px solid #eee; padding-top: 10px; }
+.post-footer button { background: none; border: none; color: #65676b; font-weight: bold; cursor: pointer; display: flex; align-items: center; font-size: 0.9rem; }
+.post-footer button:hover { background: #f0f2f5; border-radius: 5px; padding: 5px 10px; margin: -5px -10px; }
